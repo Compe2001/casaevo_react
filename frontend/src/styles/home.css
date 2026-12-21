@@ -1,0 +1,478 @@
+/* ===== RESET Y BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  color: #2c2c2c;
+  background-color: #faf8f5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  color: #3d2c1e;
+  letter-spacing: -0.5px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: #a67c52;
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 500;
+  transition: background 0.3s, transform 0.2s;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-primary:hover {
+  background-color: #8b6542;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(166, 124, 82, 0.3);
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: #fff;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 12px 0;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  max-width: 300px;
+}
+
+.logo::after {
+  content: ".";
+  color: #a67c52;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.nav-links a {
+  font-weight: 500;
+  color: #3d2c1e;
+  transition: color 0.3s;
+  position: relative;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #a67c52;
+  transition: width 0.3s;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links a:hover {
+  color: #a67c52;
+}
+
+.btn-contacto {
+  background: #a67c52;
+  color: #fff !important;
+  padding: 8px 20px;
+  border-radius: 30px;
+  transition: background 0.3s;
+}
+
+.btn-contacto:hover {
+  background: #8b6542 !important;
+}
+
+.btn-contacto::after {
+  display: none !important;
+}
+
+.hamburger {
+  display: none;
+  font-size: 1.6rem;
+  color: #3d2c1e;
+  cursor: pointer;
+}
+
+/* ===== HERO ===== */
+.hero {
+  position: relative;
+  background: url('/assets/img/brikka-ambientado.webp') center/cover no-repeat;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.hero-content h1 {
+  font-size: 3.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  letter-spacing: -1px;
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+/* ===== GALERÍA ===== */
+.galeria {
+  padding: 5rem 0;
+  background: #fff;
+}
+
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.galeria-item {
+  background: #faf8f5;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.galeria-item img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+}
+
+.galeria-item h3 {
+  padding: 1rem 1rem 0.25rem;
+  font-size: 1.2rem;
+  color: #3d2c1e;
+}
+
+.galeria-item p {
+  padding: 0 1rem 1.2rem;
+  color: #6a5a4a;
+  font-size: 0.95rem;
+}
+
+/* ===== VENTAJAS ===== */
+.ventajas {
+  padding: 4rem 0;
+  background: #f4efe8;
+}
+
+.ventajas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2.5rem;
+  text-align: center;
+}
+
+.ventaja-item i {
+  font-size: 2.8rem;
+  color: #a67c52;
+  margin-bottom: 0.8rem;
+}
+
+.ventaja-item h3 {
+  font-size: 1.3rem;
+  color: #3d2c1e;
+  margin-bottom: 0.4rem;
+}
+
+.ventaja-item p {
+  color: #5f4f3e;
+}
+
+/* ===== TESTIMONIOS ===== */
+.testimonios {
+  padding: 4rem 0;
+  background: #fff;
+}
+
+.testimonios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.testimonio-item {
+  background: #faf8f5;
+  padding: 1.8rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  border-left: 4px solid #a67c52;
+}
+
+.testimonio-item p {
+  font-style: italic;
+  color: #3d2c1e;
+  margin-bottom: 0.8rem;
+}
+
+.testimonio-item span {
+  font-weight: 600;
+  color: #a67c52;
+  display: block;
+  text-align: right;
+}
+
+/* ===== CONTACTO ===== */
+.contacto {
+  padding: 5rem 0;
+  background: #f4efe8;
+}
+
+.contacto-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.contacto-form {
+  background: #fff;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+  color: #3d2c1e;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  transition: border 0.3s;
+  background: #fcfaf7;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #a67c52;
+  box-shadow: 0 0 0 3px rgba(166, 124, 82, 0.15);
+}
+
+.contacto-info {
+  background: #fff;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+.contacto-info h3 {
+  font-size: 1.4rem;
+  color: #3d2c1e;
+  margin-bottom: 1.2rem;
+}
+
+.contacto-info p {
+  margin-bottom: 0.8rem;
+  color: #5f4f3e;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.contacto-info i {
+  color: #a67c52;
+  width: 1.4rem;
+}
+
+.redes {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1.2rem;
+}
+
+.redes a {
+  background: #f4efe8;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #3d2c1e;
+  transition: background 0.3s, color 0.3s;
+  font-size: 1.2rem;
+}
+
+.redes a:hover {
+  background: #a67c52;
+  color: #fff;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #3d2c1e;
+  color: #ddd;
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.footer p:first-child {
+  font-weight: 500;
+  margin-bottom: 0.2rem;
+}
+
+.footer p:last-child {
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+  .contacto-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding: 1rem 0;
+    gap: 1rem;
+    background: #fff;
+    border-top: 1px solid #eee;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .galeria-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    min-height: 60vh;
+  }
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  .btn-primary {
+    padding: 10px 24px;
+    font-size: 0.9rem;
+  }
+}
+/* ===== NAVEGACIÓN COMPARTIDA CON EL CATÁLOGO ===== */
+.brand { flex: 0 0 auto; display: block; }
+.brand .logo { width: 220px; max-width: 100%; height: auto; }
+.nav-container { flex-wrap: nowrap; gap: 1.5rem; }
+.nav-links { gap: clamp(1rem, 2vw, 1.8rem); }
+.nav-links a { white-space: nowrap; }
+.nav-links a[aria-current="page"] { color: #8b6542; }
+.nav-links a[aria-current="page"]::after { width: 100%; }
+button.hamburger { border: 0; background: transparent; padding: 7px 10px; line-height: 1; }
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 2px solid #8b6542; outline-offset: 4px;
+}
+#contacto, #modelos { scroll-margin-top: 96px; }
+@media (max-width: 950px) {
+  .nav-container { flex-wrap: wrap; gap: 0.75rem; }
+  .brand .logo { width: 180px; }
+  .nav-links { display: none; flex-direction: column; width: 100%; padding: 1rem 0; gap: 1rem; border-top: 1px solid #eee; }
+  .nav-links.active { display: flex; }
+  .hamburger { display: block; }
+}

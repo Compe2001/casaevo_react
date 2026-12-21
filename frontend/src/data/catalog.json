@@ -1,0 +1,2025 @@
+[
+  {
+    "slug": "sillones",
+    "name": "Sillones",
+    "description": "Piezas de acento que aportan personalidad a salas, habitaciones y espacios de encuentro.",
+    "photo": {
+      "src": "/assets/img/catalogo/sillones-ambientado.webp",
+      "alt": "Ambientación de la colección de sillones"
+    },
+    "products": [
+      {
+        "id": "axia",
+        "group": "Giratorios",
+        "name": "Axia",
+        "type": "Sillón ocasional · Giratorio · Altura ajustable",
+        "description": "Sillón de asiento y respaldo acolchados con costuras geométricas y base negra de cuatro patas. Un acento de carácter vintage para interiores modernos.",
+        "photo": {
+          "src": "/assets/img/catalogo/axia.webp",
+          "alt": "Axia — Sillón ocasional · Giratorio · Altura ajustable"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/axia-detalle-1.webp",
+            "alt": "Axia: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/axia-detalle-2.webp",
+            "alt": "Axia: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.65 × 0.80 × 0.96 m"
+          ],
+          [
+            "Peso",
+            "12 kg"
+          ],
+          [
+            "Volumen",
+            "0.200 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=5"
+      },
+      {
+        "id": "snug",
+        "group": "Giratorios",
+        "name": "Snug",
+        "type": "Sillón ocasional · Giratorio",
+        "description": "Sillón de respaldo acolchado con costuras geométricas y base negra de cuatro puntas. Su asiento redondeado añade un aire acogedor a zonas de descanso.",
+        "photo": {
+          "src": "/assets/img/catalogo/snug.webp",
+          "alt": "Snug — Sillón ocasional · Giratorio"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/snug-detalle-1.webp",
+            "alt": "Snug: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/snug-detalle-2.webp",
+            "alt": "Snug: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.77 × 0.72 × 0.83 m"
+          ],
+          [
+            "Peso",
+            "12 kg"
+          ],
+          [
+            "Volumen",
+            "0.2649 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=5"
+      },
+      {
+        "id": "bubbly",
+        "group": "Ocasionales",
+        "name": "Bubbly",
+        "type": "Sillón ocasional",
+        "description": "Sillón de formas redondeadas, patas volumétricas y cojín de respaldo. Su tono mostaza y diseño escultórico añaden un aire creativo a la sala de estar.",
+        "photo": {
+          "src": "/assets/img/catalogo/bubbly.webp",
+          "alt": "Bubbly — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/bubbly-detalle-1.webp",
+            "alt": "Bubbly: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/bubbly-detalle-2.webp",
+            "alt": "Bubbly: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.70 × 0.75 × 0.80 m"
+          ],
+          [
+            "Peso",
+            "15.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.2399 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=6"
+      },
+      {
+        "id": "slate",
+        "group": "Giratorios",
+        "name": "Slate",
+        "type": "Sillón ocasional · Giratorio",
+        "description": "Sillón de respaldo envolvente abierto y base escultural tapizada. Su tono azul verdoso intenso aporta profundidad y un estilo sofisticado al interior.",
+        "photo": {
+          "src": "/assets/img/catalogo/slate.webp",
+          "alt": "Slate — Sillón ocasional · Giratorio"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/slate-detalle-1.webp",
+            "alt": "Slate: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/slate-detalle-2.webp",
+            "alt": "Slate: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.70 × 0.64 × 0.76 m"
+          ],
+          [
+            "Peso",
+            "15.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.2475 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=6"
+      },
+      {
+        "id": "halo",
+        "group": "Giratorios",
+        "name": "Halo",
+        "type": "Sillón ocasional · Giratorio",
+        "description": "Sillón de silueta escultórica, respaldo abierto y base voluminosa. Su tapizado verde profundo crea un punto focal elegante en interiores sofisticados.",
+        "photo": {
+          "src": "/assets/img/catalogo/halo.webp",
+          "alt": "Halo — Sillón ocasional · Giratorio"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/halo-detalle-1.webp",
+            "alt": "Halo: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/halo-detalle-2.webp",
+            "alt": "Halo: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.70 × 0.64 × 0.76 m"
+          ],
+          [
+            "Peso",
+            "15.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.2475 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=7"
+      },
+      {
+        "id": "jet",
+        "group": "Ocasionales",
+        "name": "Jet",
+        "type": "Sillón ocasional",
+        "description": "Sillón de asiento amplio, respaldo acanalado y base tubular negra. Su estética de inspiración industrial aporta estilo y ligereza a espacios modernos.",
+        "photo": {
+          "src": "/assets/img/catalogo/jet.webp",
+          "alt": "Jet — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/jet-detalle-1.webp",
+            "alt": "Jet: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/jet-detalle-2.webp",
+            "alt": "Jet: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.66 × 0.65 × 0.77 m"
+          ],
+          [
+            "Peso",
+            "11.6 kg"
+          ],
+          [
+            "Volumen",
+            "0.191 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=7"
+      },
+      {
+        "id": "kanda",
+        "group": "Giratorios",
+        "name": "Kanda",
+        "type": "Sillón ocasional · Giratorio",
+        "description": "Sillón giratorio de respaldo alto con costuras geométricas y asiento envolvente. Su silueta contemporánea ofrece un área de descanso de estilo actual.",
+        "photo": {
+          "src": "/assets/img/catalogo/kanda.webp",
+          "alt": "Kanda — Sillón ocasional · Giratorio"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/kanda-detalle-1.webp",
+            "alt": "Kanda: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/kanda-detalle-2.webp",
+            "alt": "Kanda: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.82 × 0.85 × 1.00 m"
+          ],
+          [
+            "Peso",
+            "13.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.420 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=8"
+      },
+      {
+        "id": "ivy",
+        "group": "Ocasionales",
+        "name": "Ivy",
+        "type": "Sillón ocasional",
+        "description": "Sillón de inspiración moderna con cojines verde profundo, asiento amplio y estructura negra esbelta. Una pieza ideal para rincones de lectura y salas.",
+        "photo": {
+          "src": "/assets/img/catalogo/ivy.webp",
+          "alt": "Ivy — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/ivy-detalle-1.webp",
+            "alt": "Ivy: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/ivy-detalle-2.webp",
+            "alt": "Ivy: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.65 × 0.86 × 1.00 m"
+          ],
+          [
+            "Peso",
+            "9 kg"
+          ],
+          [
+            "Volumen",
+            "0.186 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=8"
+      },
+      {
+        "id": "malai",
+        "group": "Giratorios",
+        "name": "Malai",
+        "type": "Sillón ocasional · Giratorio",
+        "description": "Sillón giratorio de respaldo alto con costuras geométricas, asiento envolvente y base negra. Su tono gris oscuro aporta elegancia a zonas de descanso.",
+        "photo": {
+          "src": "/assets/img/catalogo/malai.webp",
+          "alt": "Malai — Sillón ocasional · Giratorio"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/malai-detalle-1.webp",
+            "alt": "Malai: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/malai-detalle-2.webp",
+            "alt": "Malai: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.77 × 0.80 × 0.98 m"
+          ],
+          [
+            "Peso",
+            "13 kg"
+          ],
+          [
+            "Volumen",
+            "0.363 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=9"
+      },
+      {
+        "id": "orbit",
+        "group": "Ocasionales",
+        "name": "Orbit",
+        "type": "Sillón ocasional",
+        "description": "Sillón de respaldo curvo formado por volúmenes acolchados y patas negras esbeltas. Su diseño de inspiración retro aporta un detalle fresco y refinado.",
+        "photo": {
+          "src": "/assets/img/catalogo/orbit.webp",
+          "alt": "Orbit — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/orbit-detalle-1.webp",
+            "alt": "Orbit: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/orbit-detalle-2.webp",
+            "alt": "Orbit: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.82 × 0.74 × 0.70 m"
+          ],
+          [
+            "Peso",
+            "17.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.2973 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=9"
+      },
+      {
+        "id": "pulse",
+        "group": "Ocasionales",
+        "name": "Pulse",
+        "type": "Sillón ocasional",
+        "description": "Sillón de respaldo alto y silueta fluida, con asiento de curvas suaves y base negra de cuatro patas. Su diseño sobrio armoniza con salas minimalistas.",
+        "photo": {
+          "src": "/assets/img/catalogo/pulse.webp",
+          "alt": "Pulse — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/pulse-detalle-1.webp",
+            "alt": "Pulse: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/pulse-detalle-2.webp",
+            "alt": "Pulse: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.71 × 0.68 × 1.00 m"
+          ],
+          [
+            "Peso",
+            "12 kg"
+          ],
+          [
+            "Volumen",
+            "0.277 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=10"
+      },
+      {
+        "id": "sahara",
+        "group": "Ocasionales",
+        "name": "Sahara",
+        "type": "Sillón ocasional",
+        "description": "Sillón de formas escultóricas, respaldo abierto y patas tapizadas de gran volumen. Su tono arena y curvas suaves crean un espacio acogedor y elegante.",
+        "photo": {
+          "src": "/assets/img/catalogo/sahara.webp",
+          "alt": "Sahara — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/sahara-detalle-1.webp",
+            "alt": "Sahara: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/sahara-detalle-2.webp",
+            "alt": "Sahara: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.85 × 0.70 × 0.75 m"
+          ],
+          [
+            "Peso",
+            "21 kg"
+          ],
+          [
+            "Volumen",
+            "0.2314 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=10"
+      },
+      {
+        "id": "piuma",
+        "group": "Ocasionales",
+        "name": "Piuma",
+        "type": "Sillón ocasional",
+        "description": "Sillón de respaldo acolchado con cabecera delineada, asiento envolvente y base negra de cuatro puntas. Ideal para disfrutar de un descanso con estilo.",
+        "photo": {
+          "src": "/assets/img/catalogo/piuma.webp",
+          "alt": "Piuma — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/piuma-detalle-1.webp",
+            "alt": "Piuma: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/piuma-detalle-2.webp",
+            "alt": "Piuma: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.73 × 0.65 × 0.89 m"
+          ],
+          [
+            "Peso",
+            "11 kg"
+          ],
+          [
+            "Volumen",
+            "0.2625 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=11"
+      },
+      {
+        "id": "hygga",
+        "group": "Ocasionales",
+        "name": "Hygga",
+        "type": "Sillón ocasional",
+        "description": "Sillón de asiento redondeado, respaldo abierto y patas oscuras. Su textura grisácea y estética compacta crean un rincón de descanso con estilo actual.",
+        "photo": {
+          "src": "/assets/img/catalogo/hygga.webp",
+          "alt": "Hygga — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/hygga-detalle-1.webp",
+            "alt": "Hygga: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/hygga-detalle-2.webp",
+            "alt": "Hygga: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.65 × 0.67 × 0.79 m"
+          ],
+          [
+            "Peso",
+            "10.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.191 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=11"
+      },
+      {
+        "id": "delya",
+        "group": "Giratorios",
+        "name": "Delya",
+        "type": "Sillón ocasional · Giratorio",
+        "description": "Sillón de respaldo alto con costuras verticales, brazos curvos y base negra de pies angulados. Su estética envolvente invita a disfrutar del descanso.",
+        "photo": {
+          "src": "/assets/img/catalogo/delya.webp",
+          "alt": "Delya — Sillón ocasional · Giratorio"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/delya-detalle-1.webp",
+            "alt": "Delya: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/delya-detalle-2.webp",
+            "alt": "Delya: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.68 × 0.72 × 0.89 m"
+          ],
+          [
+            "Peso",
+            "10.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.2105 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=12"
+      },
+      {
+        "id": "sphere",
+        "group": "Ocasionales",
+        "name": "Sphere",
+        "type": "Sillón ocasional",
+        "description": "Sillón de silueta curva con brazos integrados que descienden hasta el suelo. Su diseño minimalista y envolvente crea una atmósfera plácida en la sala.",
+        "photo": {
+          "src": "/assets/img/catalogo/sphere.webp",
+          "alt": "Sphere — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/sphere-detalle-1.webp",
+            "alt": "Sphere: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/sphere-detalle-2.webp",
+            "alt": "Sphere: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.83 × 0.75 × 0.74 m"
+          ],
+          [
+            "Peso",
+            "16.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.4657 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=12"
+      },
+      {
+        "id": "fioren",
+        "group": "Ocasionales",
+        "name": "Fioren",
+        "type": "Sillón ocasional",
+        "description": "Sillón de cojines en gris y estructura negra de líneas rectas. Su diseño abierto equilibra comodidad y ligereza visual en salas y rincones de lectura.",
+        "photo": {
+          "src": "/assets/img/catalogo/fioren.webp",
+          "alt": "Fioren — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/fioren-detalle-1.webp",
+            "alt": "Fioren: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/fioren-detalle-2.webp",
+            "alt": "Fioren: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.69 × 0.80 × 0.83 m"
+          ],
+          [
+            "Peso",
+            "8.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.1548 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=13"
+      },
+      {
+        "id": "luxley",
+        "group": "Ocasionales",
+        "name": "Luxley",
+        "type": "Sillón ocasional",
+        "description": "Sillón de respaldo alto segmentado, asiento envolvente y base de cuatro puntas. El tapizado gris texturizado aporta profundidad a interiores modernos.",
+        "photo": {
+          "src": "/assets/img/catalogo/luxley.webp",
+          "alt": "Luxley — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/luxley-detalle-1.webp",
+            "alt": "Luxley: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/luxley-detalle-2.webp",
+            "alt": "Luxley: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.77 × 0.72 × 0.83 m"
+          ],
+          [
+            "Peso",
+            "12 kg"
+          ],
+          [
+            "Volumen",
+            "0.2649 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=13"
+      },
+      {
+        "id": "renaud",
+        "group": "Giratorios",
+        "name": "Renaud",
+        "type": "Sillón ocasional · Giratorio",
+        "description": "Sillón giratorio de respaldo alto, brazos integrados y base negra de cuatro puntas. Las líneas suaves y el tapizado claro crean una estética refinada.",
+        "photo": {
+          "src": "/assets/img/catalogo/renaud.webp",
+          "alt": "Renaud — Sillón ocasional · Giratorio"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/renaud-detalle-1.webp",
+            "alt": "Renaud: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/renaud-detalle-2.webp",
+            "alt": "Renaud: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.81 × 0.80 × 1.00 m"
+          ],
+          [
+            "Peso",
+            "13.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.422 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=14"
+      },
+      {
+        "id": "strata",
+        "group": "Giratorios",
+        "name": "Strata",
+        "type": "Sillón ocasional · Giratorio",
+        "description": "Sillón giratorio de respaldo alto con cabecera curvada, brazos envolventes y base negra. Su diseño esbelto aporta elegancia a los rincones de lectura.",
+        "photo": {
+          "src": "/assets/img/catalogo/strata.webp",
+          "alt": "Strata — Sillón ocasional · Giratorio"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/strata-detalle-1.webp",
+            "alt": "Strata: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/strata-detalle-2.webp",
+            "alt": "Strata: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.75 × 0.75 × 1.10 m"
+          ],
+          [
+            "Peso",
+            "19 kg"
+          ],
+          [
+            "Volumen",
+            "0.375 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=14"
+      },
+      {
+        "id": "velar",
+        "group": "Ocasionales",
+        "name": "Velar",
+        "type": "Sillón ocasional",
+        "description": "Sillón de cojines amplios en tono mostaza y patas negras esbeltas. Su estética de líneas informales añade color y personalidad a rincones de descanso.",
+        "photo": {
+          "src": "/assets/img/catalogo/velar.webp",
+          "alt": "Velar — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/velar-detalle-1.webp",
+            "alt": "Velar: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/velar-detalle-2.webp",
+            "alt": "Velar: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.65 × 0.86 × 1.00 m"
+          ],
+          [
+            "Peso",
+            "9 kg"
+          ],
+          [
+            "Volumen",
+            "0.186 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=15"
+      },
+      {
+        "id": "vibe",
+        "group": "Con taburete",
+        "name": "Vibe",
+        "type": "Sillón y taburete",
+        "description": "Sillón verde con respaldo alto, brazos integrados y reposapiés independiente. Sus bases circulares negras crean un rincón de descanso con estilo chic.",
+        "photo": {
+          "src": "/assets/img/catalogo/vibe.webp",
+          "alt": "Vibe — Sillón y taburete"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/vibe-detalle-1.webp",
+            "alt": "Vibe: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/vibe-detalle-2.webp",
+            "alt": "Vibe: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas del sillón",
+            "0.70 × 0.80 × 0.95 m"
+          ],
+          [
+            "Medidas del taburete",
+            "0.47 × 0.42 × 0.45 m"
+          ],
+          [
+            "Peso sillón / taburete",
+            "14 kg / 4 kg"
+          ],
+          [
+            "Volumen",
+            "0.591 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=15"
+      },
+      {
+        "id": "lumos",
+        "group": "Con taburete",
+        "name": "Lumos",
+        "type": "Sillón y taburete",
+        "description": "Sillón de respaldo alto y reposapiés independiente, los dos sobre bases circulares negras. Su estética serena transforma cualquier rincón de descanso.",
+        "photo": {
+          "src": "/assets/img/catalogo/lumos.webp",
+          "alt": "Lumos — Sillón y taburete"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/lumos-detalle-1.webp",
+            "alt": "Lumos: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/lumos-detalle-2.webp",
+            "alt": "Lumos: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas del sillón",
+            "0.70 × 0.80 × 0.95 m"
+          ],
+          [
+            "Medidas del taburete",
+            "0.47 × 0.42 × 0.45 m"
+          ],
+          [
+            "Peso sillón / taburete",
+            "14 kg / 4 kg"
+          ],
+          [
+            "Volumen",
+            "0.591 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=16"
+      },
+      {
+        "id": "vivid",
+        "group": "Ocasionales",
+        "name": "Vivid",
+        "type": "Sillón ocasional",
+        "description": "Sillón de respaldo curvo continuo, tapizado claro y estructura negra visible. Su diseño envolvente y ligero complementa interiores de estética actual.",
+        "photo": {
+          "src": "/assets/img/catalogo/vivid.webp",
+          "alt": "Vivid — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/vivid-detalle-1.webp",
+            "alt": "Vivid: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/vivid-detalle-2.webp",
+            "alt": "Vivid: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.70 × 0.70 × 0.74 m"
+          ],
+          [
+            "Peso",
+            "14.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.215 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=16"
+      },
+      {
+        "id": "selma",
+        "group": "Ocasionales",
+        "name": "Selma",
+        "type": "Sillón ocasional",
+        "description": "Sillón de respaldo abotonado, brazos curvos y base tubular negra. Su diseño de inspiración retro aporta una dosis de elegancia a salas contemporáneas.",
+        "photo": {
+          "src": "/assets/img/catalogo/selma.webp",
+          "alt": "Selma — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/selma-detalle-1.webp",
+            "alt": "Selma: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/selma-detalle-2.webp",
+            "alt": "Selma: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.66 × 0.70 × 0.85 m"
+          ],
+          [
+            "Peso",
+            "8.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.3147 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=17"
+      },
+      {
+        "id": "cashmere",
+        "group": "Ocasionales",
+        "name": "Cashmere",
+        "type": "Sillón ocasional",
+        "description": "Sillón de respaldo curvo y brazos integrados, con tapizado de textura suave y fina y patas negras. Un acento refinado para salas de estética luminosa.",
+        "photo": {
+          "src": "/assets/img/catalogo/cashmere.webp",
+          "alt": "Cashmere — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/cashmere-detalle-1.webp",
+            "alt": "Cashmere: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/cashmere-detalle-2.webp",
+            "alt": "Cashmere: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.67 × 0.71 × 0.78 m"
+          ],
+          [
+            "Peso",
+            "8 kg"
+          ],
+          [
+            "Volumen",
+            "0.1904 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=17"
+      },
+      {
+        "id": "graphit",
+        "group": "Ocasionales",
+        "name": "Graphit",
+        "type": "Sillón ocasional",
+        "description": "Sillón de respaldo redondeado, tapizado gris oscuro y patas negras. Una pieza de carácter contemporáneo que aporta distinción y elegancia a las salas.",
+        "photo": {
+          "src": "/assets/img/catalogo/graphit.webp",
+          "alt": "Graphit — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/graphit-detalle-1.webp",
+            "alt": "Graphit: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/graphit-detalle-2.webp",
+            "alt": "Graphit: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.67 × 0.71 × 0.78 m"
+          ],
+          [
+            "Peso",
+            "8 kg"
+          ],
+          [
+            "Volumen",
+            "0.1904 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=18"
+      },
+      {
+        "id": "baccara",
+        "group": "Ocasionales",
+        "name": "Baccara",
+        "type": "Sillón ocasional",
+        "description": "Sillón de líneas sinuosas, respaldo envolvente y patas negras estilizadas. Su tapizado en tono vino añade calidez y personalidad a espacios elegantes.",
+        "photo": {
+          "src": "/assets/img/catalogo/baccara.webp",
+          "alt": "Baccara — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/baccara-detalle-1.webp",
+            "alt": "Baccara: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/baccara-detalle-2.webp",
+            "alt": "Baccara: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.67 × 0.71 × 0.78 m"
+          ],
+          [
+            "Peso",
+            "8 kg"
+          ],
+          [
+            "Volumen",
+            "0.1904 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=18"
+      },
+      {
+        "id": "prism",
+        "group": "Ocasionales",
+        "name": "Prism",
+        "type": "Sillón ocasional",
+        "description": "Sillón de cojines oscuros, respaldo inclinado y patas negras estilizadas. Su estética sutil y ligera complementa salas y espacios de lectura modernos.",
+        "photo": {
+          "src": "/assets/img/catalogo/prism.webp",
+          "alt": "Prism — Sillón ocasional"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/prism-detalle-1.webp",
+            "alt": "Prism: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/prism-detalle-2.webp",
+            "alt": "Prism: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.65 × 0.86 × 1.00 m"
+          ],
+          [
+            "Peso",
+            "9 kg"
+          ],
+          [
+            "Volumen",
+            "0.186 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": null
+      }
+    ]
+  },
+  {
+    "slug": "bancos",
+    "name": "Bancos",
+    "description": "Diseños para barras, desayunadores y espacios de convivencia.",
+    "photo": {
+      "src": "/assets/img/catalogo/bancos-ambientado.webp",
+      "alt": "Ambientación de la colección de bancos"
+    },
+    "products": [
+      {
+        "id": "altivo",
+        "group": "Fijos",
+        "name": "Altivo",
+        "type": "Banco",
+        "description": "Banco alto de asiento envolvente y patas esbeltas con detalles dorados. Su silueta ligera aporta un acento elegante a barras y cocinas contemporáneas.",
+        "photo": {
+          "src": "/assets/img/catalogo/altivo.webp",
+          "alt": "Altivo — Banco"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/altivo-detalle-1.webp",
+            "alt": "Altivo: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/altivo-detalle-2.webp",
+            "alt": "Altivo: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.52 × 0.50 × 0.94 m"
+          ],
+          [
+            "Peso",
+            "6.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.0832 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=21"
+      },
+      {
+        "id": "clarya",
+        "group": "Fijos",
+        "name": "Clarya",
+        "type": "Banco",
+        "description": "Banco alto de respaldo curvo y asiento tapizado, con patas negras de formas rectas. Su diseño esbelto complementa cocinas, barras y espacios modernos.",
+        "photo": {
+          "src": "/assets/img/catalogo/clarya.webp",
+          "alt": "Clarya — Banco"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/clarya-detalle-1.webp",
+            "alt": "Clarya: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/clarya-detalle-2.webp",
+            "alt": "Clarya: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.44 × 0.50 × 0.94 m"
+          ],
+          [
+            "Peso",
+            "5.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.2228 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Pares"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=21"
+      },
+      {
+        "id": "rotare",
+        "group": "Giratorios",
+        "name": "Rotare",
+        "type": "Banco · Giratorio · Altura ajustable",
+        "description": "Banco alto de respaldo envolvente, brazos integrados y base circular negra con reposapiés. Su tapizado claro da un acento elegante a barras y cocinas.",
+        "photo": {
+          "src": "/assets/img/catalogo/rotare.webp",
+          "alt": "Rotare — Banco · Giratorio · Altura ajustable"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/rotare-detalle-1.webp",
+            "alt": "Rotare: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/rotare-detalle-2.webp",
+            "alt": "Rotare: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.51 × 0.48 × 0.90–1.06 m"
+          ],
+          [
+            "Peso",
+            "5.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.1047 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=22"
+      },
+      {
+        "id": "faina",
+        "group": "Giratorios",
+        "name": "Faina",
+        "type": "Banco · Giratorio · Altura ajustable",
+        "description": "Banco de barra con respaldo inclinado, asiento acolchado y base negra circular con reposapiés. Su perfil contemporáneo complementa interiores urbanos.",
+        "photo": {
+          "src": "/assets/img/catalogo/faina.webp",
+          "alt": "Faina — Banco · Giratorio · Altura ajustable"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/faina-detalle-1.webp",
+            "alt": "Faina: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/faina-detalle-2.webp",
+            "alt": "Faina: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.51 × 0.54 × 0.93–1.13 m"
+          ],
+          [
+            "Peso",
+            "7.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.1073 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Pares"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=22"
+      },
+      {
+        "id": "flip",
+        "group": "Giratorios",
+        "name": "Flip",
+        "type": "Banco · Giratorio · Altura ajustable",
+        "description": "Banco alto de respaldo bajo y envolvente, asiento tapizado y base circular en tono neutro. Su estilo minimalista aporta equilibrio a barras y cocinas.",
+        "photo": {
+          "src": "/assets/img/catalogo/flip.webp",
+          "alt": "Flip — Banco · Giratorio · Altura ajustable"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/flip-detalle-1.webp",
+            "alt": "Flip: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/flip-detalle-2.webp",
+            "alt": "Flip: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.45 × 0.40 × 0.75–0.95 m"
+          ],
+          [
+            "Peso",
+            "6 kg"
+          ],
+          [
+            "Altura de asiento",
+            "Por confirmar"
+          ],
+          [
+            "Volumen",
+            "0.0549 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=23"
+      },
+      {
+        "id": "vetro",
+        "group": "Fijos",
+        "name": "Vetro",
+        "type": "Banco",
+        "description": "Banco alto de respaldo redondeado, brazos integrados y patas negras con reposapiés. El tapizado texturizado aporta un aire elegante a cocinas y bares.",
+        "photo": {
+          "src": "/assets/img/catalogo/vetro.webp",
+          "alt": "Vetro — Banco"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/vetro-detalle-1.webp",
+            "alt": "Vetro: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/vetro-detalle-2.webp",
+            "alt": "Vetro: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.90 × 0.50 × 0.90 m"
+          ],
+          [
+            "Peso",
+            "6.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.0876 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Individual"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=23"
+      },
+      {
+        "id": "volpe",
+        "group": "Giratorios",
+        "name": "Volpe",
+        "type": "Banco · Giratorio · Altura ajustable",
+        "description": "Banco alto en verde oliva con respaldo curvo, asiento tapizado y base circular negra. Una pieza con estilo contemporáneo para barras de gran carácter.",
+        "photo": {
+          "src": "/assets/img/catalogo/volpe.webp",
+          "alt": "Volpe — Banco · Giratorio · Altura ajustable"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/volpe-detalle-1.webp",
+            "alt": "Volpe: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/volpe-detalle-2.webp",
+            "alt": "Volpe: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.48 × 0.53 × 1.00–1.20 m"
+          ],
+          [
+            "Peso",
+            "9 kg"
+          ],
+          [
+            "Volumen",
+            "0.1478 m³"
+          ],
+          [
+            "Tipo de venta",
+            "Pares"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=24"
+      }
+    ]
+  },
+  {
+    "slug": "sofas-cama",
+    "name": "Sofás cama",
+    "description": "Soluciones de descanso que se adaptan a diferentes momentos del día.",
+    "photo": {
+      "src": "/assets/img/catalogo/sofas-cama-ambientado.webp",
+      "alt": "Ambientación de la colección de sofás cama"
+    },
+    "products": [
+      {
+        "id": "astore-sillon-cama",
+        "group": "Sillón cama",
+        "name": "Astore",
+        "type": "Sillón cama",
+        "description": "Sillón convertible en cama con respaldo acolchado y asiento mullido. Ideal para disfrutar de una pausa o recibir visitas sin ocupar demasiado espacio.",
+        "photo": {
+          "src": "/assets/img/catalogo/astore-sillon-cama.webp",
+          "alt": "Astore — Sillón cama"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/astore-sillon-cama-detalle-1.webp",
+            "alt": "Astore: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/astore-sillon-cama-detalle-2.webp",
+            "alt": "Astore: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas cerrado (L × F × A)",
+            "0.90 × 0.78 × 0.85 m"
+          ],
+          [
+            "Fondo extendido",
+            "1.95 m"
+          ],
+          [
+            "Peso",
+            "25 kg"
+          ],
+          [
+            "Volumen",
+            "0.3059 m³"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=26"
+      },
+      {
+        "id": "astore-love-seat-cama",
+        "group": "Love seat cama",
+        "name": "Astore",
+        "type": "Love seat cama",
+        "description": "Love seat convertible en cama con cojines acolchados y base oscura. Su diseño versátil optimiza el espacio sin renunciar a una estética contemporánea.",
+        "photo": {
+          "src": "/assets/img/catalogo/astore-love-seat-cama.webp",
+          "alt": "Astore — Love seat cama"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/astore-love-seat-cama-detalle-1.webp",
+            "alt": "Astore: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/astore-love-seat-cama-detalle-2.webp",
+            "alt": "Astore: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas cerrado (L × F × A)",
+            "1.42 × 0.78 × 0.85 m"
+          ],
+          [
+            "Fondo extendido",
+            "1.95 m"
+          ],
+          [
+            "Peso",
+            "35 kg"
+          ],
+          [
+            "Volumen",
+            "0.4722 m³"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=26"
+      }
+    ]
+  },
+  {
+    "slug": "comedores",
+    "name": "Comedores",
+    "description": "Piezas pensadas para compartir, con proporciones diversas y acabados cálidos.",
+    "photo": {
+      "src": "/assets/img/catalogo/comedores-ambientado.webp",
+      "alt": "Ambientación de la colección de comedores"
+    },
+    "products": [
+      {
+        "id": "goldsby",
+        "group": "8 sillas",
+        "name": "Goldsby",
+        "type": "Comedor ovalado · 8 sillas",
+        "description": "Comedor de mesa ovalada de presencia elegante y sillas con tapizado claro. El contraste con sus tonos madera crea un ambiente refinado para compartir.",
+        "photo": {
+          "src": "/assets/img/catalogo/goldsby.webp",
+          "alt": "Goldsby — Comedor ovalado · 8 sillas"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/goldsby-detalle-1.webp",
+            "alt": "Goldsby: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/goldsby-detalle-2.webp",
+            "alt": "Goldsby: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas mesa (L × F × A)",
+            "2.40 × 1.20 × 0.76 m"
+          ],
+          [
+            "Medidas silla (L × F × A)",
+            "0.50 × 0.55 × 0.97 m"
+          ],
+          [
+            "Peso mesa",
+            "72 kg"
+          ],
+          [
+            "Peso silla",
+            "6.5 kg"
+          ],
+          [
+            "Sillas incluidas",
+            "8 piezas"
+          ],
+          [
+            "Volumen por comedor",
+            "1.31 m³"
+          ],
+          [
+            "Cajas por comedor",
+            "7"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=28"
+      },
+      {
+        "id": "weldel",
+        "group": "4 sillas",
+        "name": "Weldel",
+        "type": "Comedor redondo · 4 sillas",
+        "description": "Comedor de mesa circular en tono madera y sillas con brazos y tapizado claro. Una propuesta de aire cálido que favorece la conversación y la cercanía.",
+        "photo": {
+          "src": "/assets/img/catalogo/weldel.webp",
+          "alt": "Weldel — Comedor redondo · 4 sillas"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/weldel-detalle-1.webp",
+            "alt": "Weldel: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/weldel-detalle-2.webp",
+            "alt": "Weldel: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas mesa (L × F × A)",
+            "1.00 × 1.00 × 0.76 m"
+          ],
+          [
+            "Medidas silla (L × F × A)",
+            "0.52 × 0.52 × 0.79 m"
+          ],
+          [
+            "Peso mesa",
+            "15.5 kg"
+          ],
+          [
+            "Peso silla",
+            "5 kg"
+          ],
+          [
+            "Sillas incluidas",
+            "4 piezas"
+          ],
+          [
+            "Volumen por comedor",
+            "1.62 m³"
+          ],
+          [
+            "Cajas por comedor",
+            "3"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=29"
+      },
+      {
+        "id": "dayton",
+        "group": "4 sillas",
+        "name": "Dayton",
+        "type": "Comedor ovalado · 4 sillas",
+        "description": "Comedor de mesa ovalada en tono madera y sillas de respaldo envolvente. Sus formas suaves favorecen la convivencia y crean una atmósfera muy hogareña.",
+        "photo": {
+          "src": "/assets/img/catalogo/dayton.webp",
+          "alt": "Dayton — Comedor ovalado · 4 sillas"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/dayton-detalle-1.webp",
+            "alt": "Dayton: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/dayton-detalle-2.webp",
+            "alt": "Dayton: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas mesa (L × F × A)",
+            "1.80 × 1.00 × 0.77 m"
+          ],
+          [
+            "Medidas silla (L × F × A)",
+            "0.54 × 0.50 × 0.80 m"
+          ],
+          [
+            "Peso mesa",
+            "30 kg"
+          ],
+          [
+            "Peso silla",
+            "5.5 kg"
+          ],
+          [
+            "Sillas incluidas",
+            "4 piezas"
+          ],
+          [
+            "Volumen por comedor",
+            "1.85 m³"
+          ],
+          [
+            "Cajas por comedor",
+            "3"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=30"
+      },
+      {
+        "id": "brunn",
+        "group": "4 sillas",
+        "name": "Brunn",
+        "type": "Comedor rectangular · 4 sillas",
+        "description": "Comedor de líneas depuradas con mesa rectangular de esquinas suaves y sillas de respaldo curvo. Ideal para crear ambientes naturales y contemporáneos.",
+        "photo": {
+          "src": "/assets/img/catalogo/brunn.webp",
+          "alt": "Brunn — Comedor rectangular · 4 sillas"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/brunn-detalle-1.webp",
+            "alt": "Brunn: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/brunn-detalle-2.webp",
+            "alt": "Brunn: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas mesa (L × F × A)",
+            "1.20 × 0.75 × 0.76 m"
+          ],
+          [
+            "Medidas silla (L × F × A)",
+            "0.44 × 0.52 × 0.74 m"
+          ],
+          [
+            "Peso mesa",
+            "18 kg"
+          ],
+          [
+            "Peso silla",
+            "4.5 kg"
+          ],
+          [
+            "Sillas incluidas",
+            "4 piezas"
+          ],
+          [
+            "Volumen por comedor",
+            "0.1721 m³"
+          ],
+          [
+            "Cajas por comedor",
+            "1"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=31"
+      },
+      {
+        "id": "dino",
+        "group": "4 sillas",
+        "name": "Dino",
+        "type": "Comedor redondo · 4 sillas",
+        "description": "Comedor de mesa circular en tono madera y sillas con brazos y tapizado claro. Una propuesta de aire cálido que favorece la conversación y la cercanía.",
+        "photo": {
+          "src": "/assets/img/catalogo/dino.webp",
+          "alt": "Dino — Comedor redondo · 4 sillas"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/dino-detalle-1.webp",
+            "alt": "Dino: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/dino-detalle-2.webp",
+            "alt": "Dino: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas mesa (L × F × A)",
+            "1.00 × 1.00 × 0.76 m"
+          ],
+          [
+            "Medidas silla (L × F × A)",
+            "0.52 × 0.52 × 0.79 m"
+          ],
+          [
+            "Peso mesa",
+            "15.5 kg"
+          ],
+          [
+            "Peso silla",
+            "5 kg"
+          ],
+          [
+            "Sillas incluidas",
+            "4 piezas"
+          ],
+          [
+            "Volumen por comedor",
+            "1.62 m³"
+          ],
+          [
+            "Cajas por comedor",
+            "3"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=32"
+      },
+      {
+        "id": "brikka",
+        "group": "6 sillas",
+        "name": "Brikka",
+        "type": "Comedor rectangular · 6 sillas",
+        "description": "Mesa rectangular en tono madera con sillas tapizadas en beige y respaldos curvos. Su diseño aporta calidez y equilibrio a los espacios de convivencia.",
+        "photo": {
+          "src": "/assets/img/catalogo/brikka.webp",
+          "alt": "Brikka — Comedor rectangular · 6 sillas"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/brikka-detalle-1.webp",
+            "alt": "Brikka: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/brikka-detalle-2.webp",
+            "alt": "Brikka: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas mesa (L × F × A)",
+            "1.50 × 0.90 × 0.76 m"
+          ],
+          [
+            "Medidas silla (L × F × A)",
+            "0.46 × 0.49 × 0.80 m"
+          ],
+          [
+            "Peso mesa",
+            "30 kg"
+          ],
+          [
+            "Peso silla",
+            "6 kg"
+          ],
+          [
+            "Sillas incluidas",
+            "6 piezas"
+          ],
+          [
+            "Volumen por comedor",
+            "Por confirmar"
+          ],
+          [
+            "Cajas por comedor",
+            "4"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=33"
+      },
+      {
+        "id": "moren",
+        "group": "6 sillas",
+        "name": "Moren",
+        "type": "Comedor rectangular · 6 sillas",
+        "description": "Una cubierta de bordes suaves y estructura en tono madera se combina con seis sillas de tapizado claro para crear un ambiente acogedor y contemporáneo.",
+        "photo": {
+          "src": "/assets/img/catalogo/moren.webp",
+          "alt": "Moren — Comedor rectangular · 6 sillas"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/moren-detalle-1.webp",
+            "alt": "Moren: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/moren-detalle-2.webp",
+            "alt": "Moren: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas mesa (L × F × A)",
+            "1.50 × 0.90 × 0.76 m"
+          ],
+          [
+            "Medidas silla (L × F × A)",
+            "0.46 × 0.49 × 0.80 m"
+          ],
+          [
+            "Peso mesa",
+            "25.5 kg"
+          ],
+          [
+            "Peso silla",
+            "6.5 kg"
+          ],
+          [
+            "Sillas incluidas",
+            "6 piezas"
+          ],
+          [
+            "Volumen por comedor",
+            "0.3048 m³"
+          ],
+          [
+            "Cajas por comedor",
+            "4"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=34"
+      }
+    ]
+  },
+  {
+    "slug": "mesas",
+    "name": "Mesas de centro y laterales",
+    "description": "Piezas versátiles que complementan tus espacios de descanso y convivencia.",
+    "photo": {
+      "src": "/assets/img/catalogo/mesas-ambientado.webp",
+      "alt": "Ambientación de la colección de mesas"
+    },
+    "products": [
+      {
+        "id": "concord-centro",
+        "group": "Mesa de centro",
+        "name": "Concord",
+        "type": "Mesa de centro",
+        "description": "Mesa de centro de líneas rectas, esquinas curvas y repisa inferior. Su acabado en tono madera aporta calidez y espacio para colocar libros y detalles.",
+        "photo": {
+          "src": "/assets/img/catalogo/concord-centro.webp",
+          "alt": "Concord — Mesa de centro"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/concord-centro-detalle-1.webp",
+            "alt": "Concord: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/concord-centro-detalle-2.webp",
+            "alt": "Concord: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "1.21 × 0.61 × 0.48 m"
+          ],
+          [
+            "Peso",
+            "20 kg"
+          ],
+          [
+            "Volumen",
+            "0.0744 m³"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=36"
+      },
+      {
+        "id": "concord-lateral",
+        "group": "Mesa lateral",
+        "name": "Concord",
+        "type": "Mesa lateral",
+        "description": "Mesa lateral de cubierta cuadrada con esquinas redondeadas y repisa inferior. Su tono madera complementa salas y rincones de lectura de forma natural.",
+        "photo": {
+          "src": "/assets/img/catalogo/concord-lateral.webp",
+          "alt": "Concord — Mesa lateral"
+        },
+        "details": [
+          {
+            "src": "/assets/img/catalogo/concord-lateral-detalle-1.webp",
+            "alt": "Concord: detalle 1"
+          },
+          {
+            "src": "/assets/img/catalogo/concord-lateral-detalle-2.webp",
+            "alt": "Concord: detalle 2"
+          }
+        ],
+        "specs": [
+          [
+            "Medidas (L × F × A)",
+            "0.50 × 0.50 × 0.58 m"
+          ],
+          [
+            "Peso",
+            "7.5 kg"
+          ],
+          [
+            "Volumen",
+            "0.0315 m³"
+          ]
+        ],
+        "pdf": "/assets/CATALOGO_MODELOS_CASAEVO_2027_WHATSAPP-2.pdf#page=36"
+      }
+    ]
+  }
+]
